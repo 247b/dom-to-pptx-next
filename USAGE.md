@@ -7,13 +7,17 @@ This document summarizes the best practices and considerations for exporting HTM
 ### Installation
 
 ```bash
-npm install dom-to-pptx
+bun add domtopptxnext
 ```
+
+You can also install it with `npm install domtopptxnext`.
+
+This fork is published on npm as `domtopptxnext`.
 
 ### Basic Usage
 
 ```javascript
-import { exportToPptx } from 'dom-to-pptx';
+import { exportToPptx } from 'domtopptxnext';
 
 // Single Slide
 await exportToPptx('#slide-container', {
@@ -30,7 +34,7 @@ await exportToPptx(Array.from(slides), {
 ### Browser Direct Usage (CDN)
 
 ```html
-<script src="https://cdn.jsdelivr.net/npm/dom-to-pptx@latest/dist/dom-to-pptx.bundle.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/domtopptxnext@latest/dist/dom-to-pptx.bundle.js"></script>
 <script>
   await domToPptx.exportToPptx('#slide', { fileName: 'slide.pptx' });
 </script>

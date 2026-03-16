@@ -41,8 +41,12 @@ Most HTML-to-PPTX libraries fail when faced with modern web design. They break o
 ## Installation
 
 ```bash
-npm install dom-to-pptx
+bun add domtopptxnext
 ```
+
+You can also install it with `npm install domtopptxnext`.
+
+This fork is published on npm as `domtopptxnext`.
 
 ## Usage
 
@@ -53,7 +57,7 @@ This library is intended for use in the browser (React, Vue, Svelte, Vanilla JS,
 By default, `dom-to-pptx` attempts to automatically find and embed your web fonts.
 
 ```javascript
-import { exportToPptx } from 'dom-to-pptx';
+import { exportToPptx } from 'domtopptxnext';
 
 document.getElementById('export-btn').addEventListener('click', async () => {
   // Pass the CSS selector of the container
@@ -68,7 +72,7 @@ document.getElementById('export-btn').addEventListener('click', async () => {
 If you are using external fonts (like Google Fonts) that are hosted on a server without CORS headers, automatic detection might fail. In that case, you can explicitly pass the font URLs:
 
 ```javascript
-import { exportToPptx } from 'dom-to-pptx';
+import { exportToPptx } from 'domtopptxnext';
 
 await exportToPptx('#slide-container', {
   fileName: 'report.pptx',
@@ -87,7 +91,7 @@ await exportToPptx('#slide-container', {
 To export multiple HTML elements as separate slides, pass an array of elements or selectors:
 
 ```javascript
-import { exportToPptx } from 'dom-to-pptx';
+import { exportToPptx } from 'domtopptxnext';
 
 document.getElementById('export-btn').addEventListener('click', async () => {
   const slideElements = document.querySelectorAll('.slide');
@@ -102,7 +106,7 @@ document.getElementById('export-btn').addEventListener('click', async () => {
 If your HTML contains SVG elements (like charts), you can keep them as vectors for editing in PowerPoint:
 
 ```javascript
-import { exportToPptx } from 'dom-to-pptx';
+import { exportToPptx } from 'domtopptxnext';
 
 await exportToPptx('#slide-with-charts', {
   fileName: 'editable-charts.pptx',
@@ -117,7 +121,7 @@ In PowerPoint, right-click the SVG image and select **"Convert to Shape"** (or *
 You can use `dom-to-pptx` directly via CDN. The bundle includes all dependencies.
 
 ```html
-<script src="https://cdn.jsdelivr.net/npm/dom-to-pptx@latest/dist/dom-to-pptx.bundle.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/domtopptxnext@latest/dist/dom-to-pptx.bundle.js"></script>
 
 <script>
   document.getElementById('export-btn').addEventListener('click', async () => {
@@ -321,8 +325,9 @@ listConfig: {
 
 ## License
 
-MIT © [Atharva Dharmendra Jagtap](https://github.com/atharva9167j) and `dom-to-pptx` contributors.
+MIT. See `LICENSE` for the full license text and attribution history.
 
 ## Acknowledgements
 
-This project is built on top of [PptxGenJS](https://github.com/gitbrent/PptxGenJS). Huge thanks to the PptxGenJS maintainers and all contributors — dom-to-pptx leverages and extends their excellent work on PPTX generation.
+This project is built on top of [PptxGenJS](https://github.com/gitbrent/PptxGenJS). Huge thanks to the PptxGenJS maintainers and all contributors - dom-to-pptx leverages and extends their excellent work on PPTX generation.
+

@@ -8,7 +8,7 @@ We welcome contributions to `dom-to-pptx`! To ensure a smooth and effective coll
 2.  **Clone Your Fork:** Clone the forked repository to your local machine:
 
     ```bash
-    git clone https://github.com/atharva9167j/dom-to-pptx.git
+    git clone https://github.com/247b/dom-to-pptx-next.git
     cd dom-to-pptx
     ```
 
@@ -23,7 +23,7 @@ We welcome contributions to `dom-to-pptx`! To ensure a smooth and effective coll
 4.  **Install Dependencies:** Install the project dependencies:
 
     ```bash
-    npm install
+    bun install
     ```
 
 5.  **Make Your Changes:** Implement your feature or bug fix. Ensure your code adheres to the project's coding style and passes all tests.
@@ -31,14 +31,14 @@ We welcome contributions to `dom-to-pptx`! To ensure a smooth and effective coll
 6.  **Run Tests:** Before submitting, run the tests to ensure everything is working correctly:
 
     ```bash
-    npm test
+    bun run test
     ```
 
 7.  **Lint and Format:** Ensure your code is properly linted and formatted:
 
     ```bash
-    npm run lint
-    npm run format
+    bun run lint
+    bun run format
     ```
 
 8.  **Commit Your Changes:** Commit your changes with a clear and concise commit message. We follow the [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) specification.
@@ -63,10 +63,10 @@ We use ESLint for linting and Prettier for code formatting. Please ensure your c
 
 ## Reporting Bugs
 
-If you find a bug, please open an issue on the [GitHub Issues](https://github.com/atharva9167j/dom-to-pptx/issues) page. Provide as much detail as possible, including steps to reproduce the bug, expected behavior, and actual behavior.
+If you find a bug, please open an issue on the [GitHub Issues](https://github.com/247b/dom-to-pptx-next/issues) page. Provide as much detail as possible, including steps to reproduce the bug, expected behavior, and actual behavior.
 
 ## Feature Requests
 
-If you have a feature request, please open an issue on the [GitHub Issues](https://github.com/atharva9167j/dom-to-pptx/issues) page. Describe your idea clearly and explain why it would be beneficial to the project.
+If you have a feature request, please open an issue on the [GitHub Issues](https://github.com/247b/dom-to-pptx-next/issues) page. Describe your idea clearly and explain why it would be beneficial to the project.
 
 Thank you for contributing!
